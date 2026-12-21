@@ -83,4 +83,3 @@ I am grateful to be funded by the [NSF Graduate Research Fellowship](https://www
 
 {{< icon name="file-pdf" pack="fas" >}} [**CV**](/uploads/adam_wei_resume.pdf) (last updated September 2026)
 
-<!-- {{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/demo_resume.pdf" "newtab" >}}resumé{{< /staticref >}}. -->
